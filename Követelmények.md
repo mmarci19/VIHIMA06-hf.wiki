@@ -54,6 +54,22 @@
 |   Folyamat  | 1. A felhasználó kiválaszt egy képet. <br /> 2. A megjelenő oldalon a hozzászólást fűzhet hozzá.                                      |
 | Utófeltétel | A komment megjelenik az oldalon.
 
+| Sorszám     | 7                                                                                                                                     |
+|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------|
+| Név         | Felhasználó módosítása|
+| Aktor       | Admin                                                                                                                           |
+| Előfeltétel | Legyen bejelentkezve.                                                                                                                 |
+|   Folyamat  | 1. Kiválasztja a felhasználót. <br /> 2. Módosításra kattintva megjelennek az adatok szerkeszthető űrlapként. <br /> 3. Az adatok módosítása után elmentődnek.                                      |
+| Utófeltétel | A felhasználók adatai módosultak.
+
+| Sorszám     | 8                                                                                                                                     |
+|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------|
+| Név         | Felhasználó törlése|
+| Aktor       | Admin                                                                                                                           |
+| Előfeltétel | Legyen bejelentkezve.                                                                                                                 |
+|   Folyamat  | 1. Kiválasztja a felhasználót. <br /> 2. Törlés gombra kattint. <br />                                 |
+| Utófeltétel | A felhasználók törlődött.
+
 
 # Sebezhetőség, kockázat elemzés
 ## Adatfolyam-diagram
