@@ -73,7 +73,7 @@
 
 # Sebezhetőség, kockázat elemzés
 ## Adatfolyam-diagram
-![data-flow](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/Component%20Diagram%20v2.png)
+![data-flow](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/DataFlow%20Diagram%20v2.png)
 
 ## Lehetséges támadások
 * Felhasználó megpróbálja más felhasználók adatait módosítani, pedig ezt csak admin teheti meg. (spoofing)
