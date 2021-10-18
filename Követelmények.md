@@ -48,7 +48,7 @@
 
 | Sorszám     | 6                                                                                                                                     |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------|
-| Név         | Komment hozzáfúzése|
+| Név         | Komment hozzáfűzése|
 | Aktor       | Felhasználó                                                                                                                           |
 | Előfeltétel | Legyen bejelentkezve.                                                                                                                 |
 |   Folyamat  | 1. A felhasználó kiválaszt egy képet. <br /> 2. A megjelenő oldalon a hozzászólást fűzhet hozzá.                                      |
