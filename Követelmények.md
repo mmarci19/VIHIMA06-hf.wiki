@@ -86,12 +86,13 @@
 ## Biztonsági követelmények és mechanizmusok:
 * Autentikáció használata:
     - Az oldal funkcióinak nagy része bejelentkezéshez kötött. Felhasználók azonosítása felhasználónév-jelszó párossal történik
-        - Amennyiben egy autentikációhoz kötött funkciót autentikálatlan felhasználó kísérel meg meghívni, a kérést elutasítjuk.
+    - Amennyiben egy autentikációhoz kötött funkciót autentikálatlan felhasználó kísérel meg meghívni, a kérést elutasítjuk.
 * Autorizáció:
     - Autentikált felhasználók közt is különféle szerepköröket különböztetünk meg. A két lehetséges szerepkör a Felhasználó és az Admin. Az Admin rendelkezik a felhasználó összes jogosultságával, viszont azon felül további műveleteket jogosult végrehajtani, ide tartozik a többi felhasználó adatainak módosítása és felhasználók törlése.
-        - Amennyiben adminisztrátor szerepkörhöz kötött műveletet kísérel meg nem adminisztrátor végrehajtani, a kérést elutasítjuk.
+    - Amennyiben adminisztrátor szerepkörhöz kötött műveletet kísérel meg nem adminisztrátor végrehajtani, a kérést elutasítjuk.
 * Felhasználók jelszavainak védelme:
     - Esetleges adatszivárgás esetén nem szeretnénk, hogyha a felhasználóink jelszavai kiszivárognának. Ennek érdekében a felhasználói jelszavakat hashelve és saltolva tároljuk.
     - Annak érdekében, hogy a felhasználói fiókokba történő illetéktelen belépések esélyét csökkentsük, a felhasználók jelszavaival kapcsolatban különféle biztonsági követelményeket támasztunk, ami megszabja, hogy legalább milyen komplexitásúnak kell lennie egy adott jelszónak.
 * Feltöltött fájlok ellenőrzése:
-    - A felhasználók nem tölthetnek fel tetszőleges fájlokat, kizárólag a CAFF specifikációjának megfelelő formátumút. A felhasználók által feltöltött fájlok tartalmát feltöltéskor ellenőrizzük, nem megfelelő formátumú állományt nem engedünk elmenteni
+    - A felhasználók nem tölthetnek fel tetszőleges fájlokat, kizárólag a CAFF specifikációjának megfelelő formátumút.
+    - A felhasználók által feltöltött fájlok tartalmát feltöltéskor ellenőrizzük, nem megfelelő formátumú állományt nem engedünk elmenteni
