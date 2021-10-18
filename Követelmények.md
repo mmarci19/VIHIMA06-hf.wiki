@@ -15,7 +15,7 @@
 | Aktor       | Felhasználó                                                                                                                           |
 | Előfeltétel | -                                                                                                                                     |
 |   Folyamat  | 1. A felhasználó kitölti a bejelentkezéshez szükséges adatokat. <br /> 2. Megnyomja a belépés gombot.|
-| Utófeltétel | A felhasználó regisztrálva van.     
+| Utófeltétel | A felhasználó be van ejel.     
 
 | Sorszám     | 3                                                                                                                                     |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------|
@@ -25,6 +25,26 @@
 |   Folyamat  | 1. A felhasználó rákattint a feltöltés gombra. <br /> 2. Kiválasztja a fájlt. <br /> 3. Rákattint a feltöltés gombra.                 |
 | Utófeltétel | A kép fel van töltve.
 
-4. CAFF letöltés
-5. CAFF keresés 
-6. Komment hozzáfűzése
+| Sorszám     | 4                                                                                                                                     |
+|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------|
+| Név         | CAFF letöltés|
+| Aktor       | Felhasználó                                                                                                                           |
+| Előfeltétel | Legyen bejelentkezve.                                                                                                                 |
+|   Folyamat  | 1. Kiválasztja a CAFF-ot. <br /> 2. Rákattint a letöltés gombra.                                                                      |
+| Utófeltétel | A kép le van töltve.
+
+| Sorszám     | 5                                                                                                                                     |
+|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------|
+| Név         | CAFF keresés|
+| Aktor       | Felhasználó                                                                                                                           |
+| Előfeltétel | Legyen bejelentkezve.                                                                                                                 |
+|   Folyamat  | 1. Rákattint a böngészés gombra  <br /> 2. A megjelenő oldalon a feltöltött CAFF-ok között böngészget.                                |
+| Utófeltétel | A képek megjelennek.
+
+| Sorszám     | 6                                                                                                                                     |
+|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------|
+| Név         | Komment hozzáfúzése|
+| Aktor       | Felhasználó                                                                                                                           |
+| Előfeltétel | Legyen bejelentkezve.                                                                                                                 |
+|   Folyamat  | 1. A felhasználó kiválaszt egy képet. <br /> 2. A megjelenő oldalon a hozzászólást fűzhet hozzá.                                      |
+| Utófeltétel | A komment megjelenik az oldalon.
