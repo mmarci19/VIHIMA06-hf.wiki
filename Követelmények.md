@@ -57,4 +57,4 @@
 
 ## Sebezhetőség, kockázat elemzés
 
-![data-flow](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/dataflow-diagram.png)-
+![data-flow](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/szgbizt.drawio%20(3).png)-
