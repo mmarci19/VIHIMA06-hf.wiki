@@ -53,3 +53,7 @@
 | Előfeltétel | Legyen bejelentkezve.                                                                                                                 |
 |   Folyamat  | 1. A felhasználó kiválaszt egy képet. <br /> 2. A megjelenő oldalon a hozzászólást fűzhet hozzá.                                      |
 | Utófeltétel | A komment megjelenik az oldalon.
+
+
+Sebezhetőség, kockázat elemzés
+![data-flow](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/dataflow-diagram.png)-
