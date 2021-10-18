@@ -1,7 +1,7 @@
 # Use case-k
 
 ## Diagram
-![](https://i.imgur.com/kcm3je7.png)
+![](https://i.imgur.com/4xFGBia.png)
 
 ## Felsorolás
 
