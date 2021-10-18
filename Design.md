@@ -1,1 +1,1 @@
-![](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/Component%20Diagram_2.png)
+![](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/Component%20Diagram%20v2.png)
