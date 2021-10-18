@@ -55,6 +55,14 @@
 | Utófeltétel | A komment megjelenik az oldalon.
 
 
-## Sebezhetőség, kockázat elemzés
-
+# Sebezhetőség, kockázat elemzés
+## Adatfolyam-diagram
 ![data-flow](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/szgbizt.drawio%20(3).png)-
+
+## Lehetséges támadások
+* Felhasználó megpróbálja más felhasználók adatait módosítani, pedig ezt csak admin teheti meg. (spoofing)
+* Felhasználó megpróbál más felhasználók adataihoz hozzáférni, pedig csak admin férhet hozzá. (spoofing)
+* Felhasználó megpróbál bejelentkezés nélkül feltölteni, letölteni vagy böngészni. (spoofing)
+* Felhasználó más nevében próbál feltölteni. (tampering)
+* Sok felhasználó kezelhetetlen mennyiségű kérést küldeni. (denial of service)
+* Felhasználó megpróbál adminként bejelentkezni. (elevation of privilege)
