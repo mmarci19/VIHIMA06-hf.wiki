@@ -101,5 +101,29 @@
     - A felhasználók nem tölthetnek fel tetszőleges fájlokat, kizárólag a CAFF specifikációjának megfelelő formátumút.
     - A felhasználók által feltöltött fájlok tartalmát feltöltéskor ellenőrizzük, nem megfelelő formátumú állományt nem engedünk elmenteni
 
-## TESZTELÉSI TERVEK
-* Funkcionális tesztesetek:
+# TESZTELÉSI TERVEK
+## Funkcionális tesztesetek:
+* Regisztráció:
+    - Megfelelő formátumú email címmel: Az elvárt kimenet, hogy az adatbázisban létrejön az adott email címmel egy felhasználó.
+    - Nem megfelelő email címmel: Az elvárt kimenet, hogy az adatbázisban nem jön létre új felhasználó.
+* Bejelentkezés:
+    - Egy létező felhasználó email címének és jelszavának megadása esetén, az Autentikációs komponens jóváhagyja a bejelentkezést.
+    - Egy nem létező felhasználó email címének és jelszavának megadása esetén, az Autentikációs komponens nem hagyja jóvá a bejelentkezést.
+* Feltöltés és letöltés:
+    - Egy megfelelő CAFF formátumú fájl feltöltése esetén, a fájl mentődik az adatbázisba.
+    - Egy nem CAFF formátumú fájl feltöltése esetén a fájl nem mentődik az adatbázisba.
+    - Egy CAFF fájl lekérésekor az adatbázis egy megfelelő formátumú CAFF fájlt ad vissza.
+* Keresés:
+    - Az adatbázisban elmentünk egy CAFF fájlt leírással együtt, majd a keresési feltételnek megadjuk a leírás egy részét és elvárjuk, hogy a funkció visszaadja a létrehozott CAFF fájlt.
+    - Az adatbázisban elmentünk egy CAFF fájlt leírással együtt, majd a keresési feltételnek egy a leírástól független szöveget adunk meg és elvárjuk, hogy a funkció ne adja vissza a létrehozott CAFF fájlt.
+* Komment:
+    - Létrehozunk egy CAFF fájlt az adatbázisban, majd meghívjuk rá a komment létrehozása funkciót. Elvárjuk, hogy az adatbázisban megjelenjen a komment.
+* Admin funkciók:
+    - Felhasználó törlése:
+    -- Ha admin felhasználó próbál meg felhasználót törölni, akkor a törlés végbemegy és az adatbázisból eltűnik a felhasználó.
+    -- Ha nem admin felhasználó próbál meg felhasználót törölni, akkor a törlés nem megy végbe.
+    - Felhasználó módosítása:
+    -- Admin módosítja egy felhasználó admin jogosultságát, ennek hatására a felhasználó adminná változik.
+    -- Egy felhasználó próbálja módosítani egy felhasználó admin jogosultságát, de a módosítás nem megy végbe.
+
+
