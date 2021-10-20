@@ -119,11 +119,10 @@
 * Komment:
     - Létrehozunk egy CAFF fájlt az adatbázisban, majd meghívjuk rá a komment létrehozása funkciót. Elvárjuk, hogy az adatbázisban megjelenjen a komment.
 * Admin funkciók:
-    - Felhasználó törlése:
-    -- Ha admin felhasználó próbál meg felhasználót törölni, akkor a törlés végbemegy és az adatbázisból eltűnik a felhasználó.
-    -- Ha nem admin felhasználó próbál meg felhasználót törölni, akkor a törlés nem megy végbe.
-    - Felhasználó módosítása:
-    -- Admin módosítja egy felhasználó admin jogosultságát, ennek hatására a felhasználó adminná változik.
-    -- Egy felhasználó próbálja módosítani egy felhasználó admin jogosultságát, de a módosítás nem megy végbe.
-
+     - Felhasználó törlése:
+     1. Ha admin felhasználó próbál meg felhasználót törölni, akkor a törlés végbemegy és az adatbázisból eltűnik a felhasználó.
+     2. Ha nem admin felhasználó próbál meg felhasználót törölni, akkor a törlés nem megy végbe.
+     - Felhasználó módosítása:
+     1. Admin módosítja egy felhasználó admin jogosultságát, ennek hatására a felhasználó adminná változik.
+     2. Egy felhasználó próbálja módosítani egy felhasználó admin jogosultságát, de a módosítás nem megy végbe.
 
