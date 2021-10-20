@@ -89,7 +89,7 @@
 
 ## Biztonsági követelmények és mechanizmusok:
 * Autentikáció használata:
-    - Az oldal funkcióinak nagy része bejelentkezéshez kötött. Felhasználók azonosítása felhasználónév-jelszó párossal történik
+    - Az oldal funkcióinak nagy része bejelentkezéshez kötött. Felhasználók azonosítása email-cím-jelszó párossal történik
     - Amennyiben egy autentikációhoz kötött funkciót autentikálatlan felhasználó kísérel meg meghívni, a kérést elutasítjuk.
 * Autorizáció:
     - Autentikált felhasználók közt is különféle szerepköröket különböztetünk meg. A két lehetséges szerepkör a Felhasználó és az Admin. Az Admin rendelkezik a felhasználó összes jogosultságával, viszont azon felül további műveleteket jogosult végrehajtani, ide tartozik a többi felhasználó adatainak módosítása és felhasználók törlése.
