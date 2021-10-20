@@ -120,9 +120,18 @@
     - Létrehozunk egy CAFF fájlt az adatbázisban, majd meghívjuk rá a komment létrehozása funkciót. Elvárjuk, hogy az adatbázisban megjelenjen a komment.
 * Admin funkciók:
      - Felhasználó törlése:
-     1. Ha admin felhasználó próbál meg felhasználót törölni, akkor a törlés végbemegy és az adatbázisból eltűnik a felhasználó.
-     2. Ha nem admin felhasználó próbál meg felhasználót törölni, akkor a törlés nem megy végbe.
+        1. Ha admin felhasználó próbál meg felhasználót törölni, akkor a törlés végbemegy és az adatbázisból eltűnik a felhasználó.
+        2. Ha nem admin felhasználó próbál meg felhasználót törölni, akkor a törlés nem megy végbe.
      - Felhasználó módosítása:
-     1. Admin módosítja egy felhasználó admin jogosultságát, ennek hatására a felhasználó adminná változik.
-     2. Egy felhasználó próbálja módosítani egy felhasználó admin jogosultságát, de a módosítás nem megy végbe.
+        1. Admin módosítja egy felhasználó admin jogosultságát, ennek hatására a felhasználó adminná változik.
+        2. Egy felhasználó próbálja módosítani egy felhasználó admin jogosultságát, de a módosítás nem megy végbe.
+
+## Biztonsági tesztelés:
+* A weboldal backendje ASP.NET technológiát használva készül, a kód statikus ellenőrzésére a Security Code Scan tool-t(https://github.com/security-code-scan/security-code-scan) fogjuk használni. 
+* A frontend forráskódjának statikus elemzésére SonarLintet használunk.
+* Natív CAFF parser tesztelése:
+     - A C/C++ kód statikus elemzésére SonarQube-t fogunk használni.
+     - A natív komponens dinamikus tesztelését Valgrind segítségével valósítjuk meg.
+
+
 
