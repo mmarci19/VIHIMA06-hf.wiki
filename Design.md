@@ -16,3 +16,12 @@
 ![](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/KepekSzureseSzekvencia.png)
 
 *4. Kép keresésének szekvenciadiagramja*
+
+![](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/caff-upload-sequence.png)
+
+*5. CAFF feltöltésének szekvenciadiagramja*
+
+![](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/delete-user-sequence.png)
+
+*6. Felhasználó törlésének szekvenciadiagramja*
+
