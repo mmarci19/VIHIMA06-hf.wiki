@@ -101,5 +101,5 @@
     - A felhasználók nem tölthetnek fel tetszőleges fájlokat, kizárólag a CAFF specifikációjának megfelelő formátumút.
     - A felhasználók által feltöltött fájlok tartalmát feltöltéskor ellenőrizzük, nem megfelelő formátumú állományt nem engedünk elmenteni
 
-##TESZTELÉSI TERVEK
+## TESZTELÉSI TERVEK
 * Funkcionális tesztesetek:
