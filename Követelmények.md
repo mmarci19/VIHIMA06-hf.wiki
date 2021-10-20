@@ -3,6 +3,8 @@
 ## Diagram
 ![](https://i.imgur.com/4xFGBia.png)
 
+*1. Use case diagram*
+
 ## Felsorolás
 
 | Sorszám     | 1                                                                                                                                     |
@@ -74,6 +76,8 @@
 # Sebezhetőség, kockázat elemzés
 ## Adatfolyam-diagram
 ![data-flow](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/DataFlow%20Diagram%20v2.png)
+
+*2. Adatfolyam diagram*
 
 ## Lehetséges támadások
 * Felhasználó megpróbálja más felhasználók adatait módosítani, pedig ezt csak admin teheti meg. (spoofing)
