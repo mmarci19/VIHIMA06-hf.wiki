@@ -127,7 +127,7 @@
         2. Egy felhasználó próbálja módosítani egy felhasználó admin jogosultságát, de a módosítás nem megy végbe.
 
 ## Biztonsági tesztelés:
-* A weboldal backendje ASP.NET technológiát használva készül, a kód statikus ellenőrzésére a Security Code Scan tool-t(https://github.com/security-code-scan/security-code-scan) fogjuk használni. 
+* A weboldal backendje ASP.NET technológiát használva készül, a kód statikus ellenőrzésére a Security Code Scan tool-t (https://github.com/security-code-scan/security-code-scan) fogjuk használni. 
 * A frontend forráskódjának statikus elemzésére SonarLintet használunk.
 * Natív CAFF parser tesztelése:
      - A C/C++ kód statikus elemzésére SonarQube-t fogunk használni.
