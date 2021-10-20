@@ -1,4 +1,4 @@
-# Use case-k
+# Use case-ek
 
 ## Diagram
 ![](https://i.imgur.com/4xFGBia.png)
