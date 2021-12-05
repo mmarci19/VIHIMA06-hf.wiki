@@ -11,20 +11,19 @@ A konvertálás folyamata:
 
 A konvertálás a convert_caff függvény meghívásával történik, az alább látható módon:
 
-void convert_caff(string filename) {
-	std::ifstream stream(filename, std::ios::in | std::ios::binary);
-	caffFileData = std::vector<uint8_t>(std::istreambuf_iterator<char>(stream), std::istreambuf_iterator<char>());
-	long long fileByteCount = caffFileData.size();
-	long long position = 0;
-	do {
-		position = read_block(position);
-	} while (position < fileByteCount);
+	void convert_caff(string filename) {
+		std::ifstream stream(filename, std::ios::in | std::ios::binary);
+		caffFileData = std::vector<uint8_t>(std::istreambuf_iterator<char>(stream), std::istreambuf_iterator<char>());
+		long long fileByteCount = caffFileData.size();
+		long long position = 0;
+		do {
+			position = read_block(position);
+		} while (position < fileByteCount);
 
-	...
-	// Write gif data to file
-	...
-}
-
+		...
+		// Write gif data to file
+		...
+	}
 
 Először beolvassuk a paraméterként kapott elérési útról a fájlt egy bufferbe, később ebből a bufferből fogjuk olvasni a fájladatokat. Egy position változóban tartjuk nyilván, hogy aktuálisan hol tartunk a fájl feldolgozásában, ez kezdetben 0. A read_block függvény egy CAFF blokk feldolgozását végzi, és visszatér a blokk végi pozícióval. Miután minden blokkot feldolgozott a program, és nem eredményezett hibát, fájlba írjuk a gifet és a hozzá tartozó jsont. A gif fájlt egy gif-h nevű, nyílt forráskódú könyvtár segítségével generáljuk(https://github.com/charlietangora/gif-h).
 
