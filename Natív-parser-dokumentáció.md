@@ -37,8 +37,10 @@ Biztonsági megfontolásokból a bufferből való olvasáshoz `.at(index)` függ
 
  # Natív komponens statikus tesztelése
 A natív komponens statikus tesztelésére a CppCheck tool-t használtuk, amely elemzi a projekt összes .c,.cpp,.h,.hpp, stb.. kiterjesztésű állományát.
+
 ![](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/native_static.PNG?raw=true)
 
-# Natív komponen dinamikus tesztelése
+# Natív komponens dinamikus tesztelése
 A natív komponenst a Valgrind memóriaszivárgást detektáló tooljával teszteltük az összes kiadott fájllal, és egy módosított, hibás állománnyal.
+
 ![](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/native_memcheck.png?raw=true)
