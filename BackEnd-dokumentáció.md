@@ -136,9 +136,9 @@ Komment hozzáadása aszinkron módon
 * IsActive()
 * * A felhasználó aktív-e
 
-A teljes felhasználói authentikációs logikát Backend és Frontend oldalon is kódgenerálással kaptuk, amit az ASP.NET 6 , illetve az Angular generált.
+# Backend statikus tesztelése
 
-A felhasználói adatbázist, hashelést, stb.
+A backend oldali kód statikus tesztelésére a 
 
-
+![Backend statikus tesztelése](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/backend_static.PNG?raw=true)
 
