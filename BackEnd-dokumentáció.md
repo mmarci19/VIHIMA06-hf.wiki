@@ -138,7 +138,9 @@ Komment hozzáadása aszinkron módon
 
 # Backend statikus tesztelése
 
-A backend oldali kód statikus tesztelésére a 
+A backend oldali kód statikus tesztelésére a SonarQube elemző eszközét használtuk.
 
 ![Backend statikus tesztelése](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/backend_static.PNG?raw=true)
+
+A tool konkrét sebezhetőséget nem talált, azonban ellátott hasznos kódolási stílusbeli tanácsokkal, illetve felhívta a figyelmünket potenciálisan aggályos fejlesztői döntésekre, mint például hogy nem maximáltuk a feltölthető fájl méretét. 
 
