@@ -136,5 +136,9 @@ Komment hozzáadása aszinkron módon
 * IsActive()
 * * A felhasználó aktív-e
 
+A teljes felhasználói authentikációs logikát Backend és Frontend oldalon is kódgenerálással kaptuk, amit az ASP.NET 6 , illetve az Angular generált.
+
+A felhasználói adatbázist, hashelést, stb.
+
 
 
