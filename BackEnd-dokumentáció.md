@@ -58,6 +58,15 @@ A jelenlegi felhasználó "jogát" adja vissza
 
 Implementálják az interfészeket.
 
+* Natív komponens hívása:
+
+* A backend parancssori argumentumokkal hívódnak meg.
+
+![](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/Ke%CC%81pernyo%CC%8Bfoto%CC%81%202021-12-05%20-%2023.19.43.png)
+
+***
+
+
 ## DAL - DATA ACCESS LAYER
 ## CaffStore.Dal 
 
