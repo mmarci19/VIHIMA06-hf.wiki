@@ -149,6 +149,14 @@ A tool konkrét sebezhetőséget nem talált, azonban ellátott hasznos kódolá
 
 # Unit Testek
 
-browseImagesReturnNotNull()
+### A StoreController alapműködését hivatott ellenőrizni.
 
-getImageByIdReturnNotNull()
+* browseImagesReturnNotNull() 
+A képek böngészése nem null-t ad vissza.
+
+* getImageByIdReturnNotNull()
+Egy kép lekérése nem null-t ad vissza.
+
+* AddCommentTest()
+Komment hozzáadása sikeres-e.
+
