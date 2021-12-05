@@ -104,7 +104,7 @@ A megadott id alapján lehet képet keresni, aszinkron módon
 * * AddComment(imageID, comment):
 Komment hozzáadása aszinkron módon
 
-Felhasználói azonosító komponens:
+## Felhasználói azonosító komponens:
 
 ## CaffStore.IdentityProvider
 
