@@ -1,4 +1,7 @@
-A FrontEnd megírásához Angular-t használtunk, és a Frontend a következő módon épül fel:
+A FrontEnd megírásához Angular-t használtunk. 
+![](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/263362826_976438359577617_6354393126953065250_n.png)
+
+A Frontend a következő módon épül fel:
 
 ## Admin
 
