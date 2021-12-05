@@ -34,3 +34,11 @@ A `read_caff_animation_data(long startIndex)` függvény esetén a hossz beolvas
 
 Feldolgozás közben különféle ellenőrzéseket végzünk hosszokra, "magic string" értékekre.
 Biztonsági megfontolásokból a bufferből való olvasáshoz `.at(index)` függvényt használjuk, amely túlindexelés esetén kivételd dob.
+
+ # Natív komponens statikus tesztelése
+A natív komponens statikus tesztelésére a CppCheck tool-t használtuk, amely elemzi a projekt összes .c,.cpp,.h,.hpp, stb.. kiterjesztésű állományát.
+![](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/native_static.png?raw=true)
+
+# Natív komponen dinamikus tesztelése
+A natív komponenst a Valgrind memóriaszivárgást detektáló tooljával teszteltük az összes kiadott fájllal, és egy módosított, hibás állománnyal.
+![](https://github.com/mmarci19/VIHIMA06-hf/blob/main/images/native_memcheck.png?raw=true)
